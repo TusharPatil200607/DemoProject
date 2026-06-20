@@ -1,0 +1,120 @@
+/* body{
+    background-color: #ffc0cb;
+} */
+body{
+    font-family: 'Poppins', sans-serif;
+        display:flex;
+        flex-direction: column;
+        min-height: 100vh;
+}
+
+.container{
+    flex: 1;
+}
+
+.navbar{
+    height:5rem;
+    background-color:white !important;
+}   
+
+.fa-compass{
+    color:#fe424d;
+    font-size: 3rem;
+}
+
+.navlink{
+    color:#222222 !important;
+}
+
+
+/* FOOTER */
+
+.f-info-links a {
+    text-decoration:none;
+    color: #222222;
+}
+
+.f-info-links a:hover {
+    text-decoration:underline;
+}
+
+.f-info-links ,   
+.f-info-socials,.f-info-brand {
+    width: 100%;
+    display:flex;
+    justify-content: center;  
+    align-items:center;
+}
+.f-info-social i {
+    font-size: 1.2rem;
+        margin-right:1rem;
+}
+.f-info {
+    text-align: center;
+    height:5rem;
+    background-color: #ebebeb;
+    display:flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: space-evenly;
+} 
+
+
+/* Cards */
+.listing-card{
+    border: none !important;
+    border-radius: 1.5rem !important;
+    overflow: hidden !important;
+    transition: all 0.3s ease;
+}
+
+.listing-card:hover{
+    transform: scale(1.02);
+}
+
+.card-img-top{
+    width: 100% !important;
+    height: 18rem !important;
+    object-fit: cover !important;
+
+    border-radius: 1.5rem !important;
+}
+
+.card-body{
+    padding: 0.8rem !important;
+}
+
+.card-text{
+    font-size: 1rem;
+    font-weight: 500;
+}
+
+/* new page */
+.add-btn{
+    background-color: #fe424d !important;
+    border:none !important;
+    color: azure !important;
+}
+
+/* edit page */
+.edit-btn{
+    background-color: #fe424d !important;
+    border: none !important; 
+    color: azure !important;
+}   
+
+/* show page */
+.show-img{
+   height: 30vh !important;
+   object-fit: cover;
+}
+
+.card-listing{
+    border:none !important;
+}
+
+.btn{
+    display: flex;
+    gap: 15px;          /* space between buttons */
+    align-items: center;
+}
